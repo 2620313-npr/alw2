@@ -1,0 +1,261 @@
+/* 기본 설정 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #0f172a;
+}
+
+/* 배경 */
+.bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(120deg, #e0f2fe, #ede9fe);
+}
+
+/* 헤더 */
+.site-header {
+  padding: 20px;
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #6366f1;
+}
+
+/* 히어로 */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-eyebrow {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.hero h1 {
+  margin: 10px 0;
+  font-size: 2.2rem;
+}
+
+.hero-highlight {
+  color: #6366f1;
+  font-weight: 800;
+}
+
+.hero-sub {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.hero-cta-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-small-text {
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* 버튼 */
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: #6366f1;
+  color: white;
+}
+
+.btn.ghost {
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* 미리보기 */
+.hero-preview {
+  display: flex;
+  justify-content: center;
+}
+
+.preview-window {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 20px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* 상단 */
+.preview-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 3px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+/* 본문 */
+.preview-body {
+  display: flex;
+  gap: 10px;
+}
+
+.preview-column {
+  flex: 1;
+}
+
+.preview-label {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-bottom: 5px;
+}
+
+/* 블록 */
+.preview-block {
+  background: #f1f5f9;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.preview-block-main {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pill {
+  background: #e0f2fe;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+}
+
+.pill-yellow {
+  background: #fef9c3;
+}
+
+.pill-green {
+  background: #dcfce7;
+}
+
+.time {
+  color: #64748b;
+}
+
+/* 진행바 */
+.bar-bg {
+  margin-top: 5px;
+  height: 5px;
+  background: #ddd;
+  border-radius: 999px;
+}
+
+.bar-fill {
+  width: 60%;
+  height: 100%;
+  background: #22c55e;
+  border-radius: inherit;
+}
+
+/* 타이머 */
+.preview-timer-card {
+  background: #f8fafc;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.timer-circle {
+  text-align: center;
+}
+
+.timer-time {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.timer-task {
+  font-size: 11px;
+  color: #64748b;
+}
+
+/* 메트릭 */
+.preview-metrics {
+  margin-top: 10px;
+}
+
+.metric {
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.metric-bar {
+  height: 5px;
+  background: #ddd;
+  border-radius: 999px;
+}
+
+.metric-fill {
+  width: 50%;
+  height: 100%;
+  background: #6366f1;
+}
+
+.metric-fill.purple {
+  background: #8b5cf6;
+}
+
+/* 문구 */
+.preview-quote {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+/* 푸터 */
+.site-footer {
+  padding: 20px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* 반응형 */
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
